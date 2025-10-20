@@ -1,0 +1,107 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f0f0;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  transition: background 0.3s, color 0.3s;
+}
+
+.container {
+  max-width: 800px;
+  margin: 30px auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.profile-pic {
+  width: 150px;
+  border-radius: 50%;
+  display: block;
+  margin: 0 auto 20px;
+}
+
+h1, h2 {
+  color: #2c3e50;
+  text-align: center;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+.toggle-btn {
+  background: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-bottom: 20px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.dark-mode {
+  background: #1e1e1e;
+  color: #eee;
+}
+
+.dark-mode .container {
+  background: #2c2c2c;
+}
+
+.dark-mode h1, .dark-mode h2 {
+  color: #90caf9;
+}
+
+@media (max-width: 600px) {
+  .container {
+    margin: 15px;
+    padding: 20px;
+  }
+}
+/* Modo claro por defecto */
+body {
+  background-color: #ffffff;
+  color: #000000;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 50px;
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+/* Modo oscuro */
+body.oscuro {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+/* Botón */
+#btn-modo {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 20px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Botón en modo claro */
+body:not(.oscuro) #btn-modo {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+/* Botón en modo oscuro */
+body.oscuro #btn-modo {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+
